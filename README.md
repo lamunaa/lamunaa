@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./github-banner.png" width="100%" alt="Amna Raza - Web Developer & Digital Creator">
-</div>
+</div><div align="center">
 # 👋 Hey, I'm Amna Raza!
 
 ### 💻 Web Developer | Digital Creator
