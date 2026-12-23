@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Amna! 👋
 
-<!--
-**lamunaa/lamunaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | Digital Creator | Tech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building useful digital experiences, exploring technology, and bringing creative ideas to life.
+
+🚀 **Currently Building:** SwiftTools
+
+💻 **Interests:** Web Development, UI/UX Design, Technology & Digital Innovation.
+
+🌱 **Currently Learning:** Modern Web Technologies.
+
+### My Projects
+- 🚀 SwiftTools – A collection of useful online tools.
+
+### Let's Connect
+- 🌐 Website: https://swiftools-web.pages.dev/
+- 💻 GitHub: You're already here!
+
+---
+*Learning, building, and improving one project at a time.* ✨
